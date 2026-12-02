@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Terapeutisk Integrationsbok · Terapeutens Verktyg</title>
+<style>:root{
+  --bg:#FBF7EC; --paper:#FFFFFF; --ink:#2B2522; --ink-soft:#6b6058;
+  --accent:#4e9077; --accent-dark:#3a7560; --line:#e7ddcd;
+  --mustard:#e7c86f; --peach:#e3b677; --sage:#a9cbb6; --bluedust:#9fb9c7;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:44px 20px 72px}
+.header{text-align:center;margin-bottom:40px}
+.tipo{display:inline-block;background:var(--accent);color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 14px;border-radius:99px;margin-bottom:14px}
+.header h1{font-size:clamp(23px,5vw,33px);line-height:1.18;margin-bottom:10px}
+.header .sub{font-size:17px;color:var(--ink-soft);max-width:600px;margin:0 auto}
+.divider{width:48px;height:3px;background:var(--accent);border-radius:2px;margin:22px auto 0}
+.section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 22px;margin-bottom:18px}
+.section h2{font-size:18px;margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.section>p{color:var(--ink-soft);margin-bottom:12px}
+.section>p:last-child{margin-bottom:0}
+.callout{border-left:4px solid var(--accent);background:var(--bg);border-radius:0 10px 10px 0;padding:14px 16px;margin:14px 0}
+.callout strong{display:block;margin-bottom:4px}
+.callout p{font-size:14px;color:var(--ink-soft);margin:0}
+.checklist{list-style:none}
+.checklist li{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px;font-size:15px}
+.checklist li:last-child{margin-bottom:0}
+.checklist li::before{content:'✓';flex-shrink:0;color:var(--accent);font-weight:700;margin-top:1px}
+.steps{list-style:none}
+.steps li{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
+.steps li:last-child{margin-bottom:0}
+.step-num{flex-shrink:0;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.step-body strong{display:block;margin-bottom:3px}
+.step-body p{font-size:15px;color:var(--ink-soft);margin:0}
+table.data{width:100%;border-collapse:collapse;font-size:14px}
+table.data th{background:var(--accent);color:#fff;padding:10px 12px;text-align:left;font-weight:600}
+table.data td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+table.data tr:last-child td{border-bottom:none}
+table.data tr:nth-child(even) td{background:var(--bg)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid-2 .card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px}
+.grid-2 .card strong{display:block;margin-bottom:6px;font-size:15px}
+.grid-2 .card p{font-size:13px;color:var(--ink-soft);margin:0}
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.qcard{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:16px 16px 16px 14px;display:flex;gap:12px;align-items:flex-start}
+.qcard .n{flex-shrink:0;font-family:Georgia,serif;font-weight:700;color:var(--accent);font-size:15px;min-width:24px}
+.qcard p{font-size:15px;color:var(--ink);margin:0;line-height:1.45}
+.next-step{background:var(--accent-dark);color:#fff;border-radius:14px;padding:26px 22px;text-align:center;margin-top:28px}
+.next-step h2{font-size:20px;margin-bottom:10px;border:none;padding:0;color:#fff}
+.next-step p{font-size:15px;opacity:.92;margin:0}
+.foot{text-align:center;margin-top:30px;font-size:12px;color:var(--ink-soft);border-top:1px solid var(--line);padding-top:18px}
+@media (max-width:520px){.section{padding:20px 16px}.grid-2,.qgrid{grid-template-columns:1fr}table.data{font-size:13px}}
+@media (max-width:380px){.header h1{font-size:21px}}
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 22px;margin-bottom:18px}
+.sheet h2{font-size:18px;margin-bottom:16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.sheet-num{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-right:8px}
+.prompt{margin-bottom:14px}
+.prompt p{font-size:15px;color:var(--ink-soft);margin-bottom:6px}
+.write-line{border-bottom:1px solid var(--line);height:28px;margin-bottom:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <span class="tipo">Bonus 3</span>
+    <h1>Terapeutisk Integrationsbok</h1>
+    <p class="sub">Sju kliniska reflektions- och observationsblad för arbete mellan sessionerna.</p>
+    <div class="divider"></div>
+  </div>
+  <div class="section">
+    <h2>Hur du använder den här boken</h2>
+    <p>Erbjud ett blad i slutet av en session. Klienten fyller i det hemma och tar med sig sina anteckningar till nästa möte.</p>
+    <div class="callout"><strong>Inga rätta svar.</strong><p>Bladen är ett stöd för självreflektion, inte en läxa. Alla svar är värdefulla.</p></div>
+  </div>
+
+  <div class="sheet">
+    <h2><span class="sheet-num">Blad 1</span>Vad jag upptäckte idag</h2>
+    <div class="prompt"><p>Det viktigaste jag fick kontakt med under sessionen var...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>En känsla jag märkte men inte hann utforska fullt ut...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Något jag vill komma ihåg till nästa gång...</p><div class="write-line"></div><div class="write-line"></div></div>
+  </div>
+
+  <div class="sheet">
+    <h2><span class="sheet-num">Blad 2</span>Veckans känsla</h2>
+    <div class="prompt"><p>Den känsla som dominerade den här veckan var...</p><div class="write-line"></div></div>
+    <div class="prompt"><p>Jag kände den starkast när...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Hur jag reagerade på känslan (vad jag gjorde, sa eller tänkte)...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Vad känslan kanske försökte berätta för mig...</p><div class="write-line"></div><div class="write-line"></div></div>
+  </div>
+
+  <div class="sheet">
+    <h2><span class="sheet-num">Blad 3</span>Mönstret jag observerat</h2>
+    <div class="prompt"><p>Ett beteende eller en reaktion som upprepade sig den här veckan...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Vad hände precis innan (situationen, personen, platsen)...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Vad jag kände inuti i det ögonblicket...</p><div class="write-line"></div></div>
+    <div class="prompt"><p>Vad mönstret kanske skyddar mig från...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Ett litet steg jag skulle kunna ta för att bryta cykeln...</p><div class="write-line"></div><div class="write-line"></div></div>
+  </div>
+
+  <div class="sheet">
+    <h2><span class="sheet-num">Blad 4</span>Ett litet steg</h2>
+    <div class="prompt"><p>Något konkret jag bestämde mig för att prova den här veckan...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Vad hände när jag provade (eller varför jag inte provade)...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Vad jag lärde mig av det...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Nästa lilla steg jag vill ta...</p><div class="write-line"></div><div class="write-line"></div></div>
+  </div>
+
+  <div class="sheet">
+    <h2><span class="sheet-num">Blad 5</span>Resursdagboken</h2>
+    <div class="prompt"><p>Ett ögonblick den här veckan då jag kände mig stark eller kapabel...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Vad hjälpte mig att hantera en svårighet?</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>En person, plats eller aktivitet som gav mig energi...</p><div class="write-line"></div><div class="write-line"></div></div>
+  </div>
+
+  <div class="sheet">
+    <h2><span class="sheet-num">Blad 6</span>Reflektionsfrågan</h2>
+    <div class="prompt"><p>Den fråga från sessionen som stannade kvar hos mig var...</p><div class="write-line"></div></div>
+    <div class="prompt"><p>Mina tankar och känslor kring den frågan under veckan...</p><div class="write-line"></div><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Vad jag förstår nu som jag inte förstod innan...</p><div class="write-line"></div><div class="write-line"></div></div>
+  </div>
+
+  <div class="sheet">
+    <h2><span class="sheet-num">Blad 7</span>Förberedelse för nästa session</h2>
+    <div class="prompt"><p>Det viktigaste jag vill prata om nästa gång är...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>Hur jag mår just nu (1–10) och vad som påverkar det...</p><div class="write-line"></div><div class="write-line"></div></div>
+    <div class="prompt"><p>En fråga jag vill ställa till mig själv i sessionen...</p><div class="write-line"></div><div class="write-line"></div></div>
+  </div>
+
+  <div class="foot">Terapeutens Verktyg · Enbart för personligt bruk · Reproduktion eller vidareförsäljning är förbjuden</div>
+</div>
+</body>
+</html>
